@@ -1,0 +1,31 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>إلى حبيبة ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Amiri:wght@700&display=swap');
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 15%,#58305c 0,transparent 40%),radial-gradient(ellipse at 85% 85%,#302e68 0,transparent 45%),#100a1b;color:#fff0f5;font-family:Cairo,Arial;overflow-x:hidden}
+section{min-height:100vh;display:grid;place-items:center;padding:24px;position:relative}.card{max-width:820px;width:100%;padding:clamp(25px,6vw,65px);text-align:center;border:1px solid #ffffff30;border-radius:30px;background:#ffffff0d;backdrop-filter:blur(12px);box-shadow:0 25px 80px #0007}
+h1,h2{font-family:Amiri,serif;color:#ffd1e5}h1{font-size:clamp(4rem,12vw,7rem);margin:10px}h2{font-size:clamp(2.4rem,7vw,4rem);margin:5px}
+p{font-size:clamp(1.1rem,3vw,1.4rem);line-height:2}.tag{color:#f4d79f;letter-spacing:2px}.heart{font-size:4rem;animation:pulse 1.4s infinite}@keyframes pulse{50%{transform:scale(1.2)}}
+button{border:0;border-radius:40px;padding:14px 28px;margin:8px;background:linear-gradient(100deg,#ff9fc9,#f5d59b);color:#32162d;font:900 1rem Cairo;cursor:pointer}button:hover{transform:translateY(-3px)}.choices{display:flex;flex-wrap:wrap;justify-content:center}.choices button{background:#ffffff18;color:white;border:1px solid #ffffff44}.letter{text-align:right;white-space:pre-line;font:700 clamp(1.2rem,3vw,1.6rem)/2 Amiri}.hint{color:#cbb9d0;font-size:.9rem}#stars{position:fixed;inset:0;pointer-events:none}
+</style><canvas id="stars"></canvas>
+<section id="s1"><div class="card"><div class="tag">حكاية صغيرة معمولة مخصوص ليكي</div><div class="heart">❤️</div><h1>حبيبة</h1><p>النهارده مش يوم عادي…<br>النهارده اليوم اللي الدنيا زادت فيه حتة حلوة.</p><button onclick="go('s2');party()">افتحي هديتك يا حبيبتي</button><p class="hint">في مفاجأة مستنياكي تحت ↓</p></div></section>
+<section id="s2"><div class="card"><div class="tag">سر صغير</div><h2>بقالي شهر بجهزلك اللحظة دي</h2><p>مش عشان أعمل حاجة كبيرة وخلاص… لكن عشان يبقى عندك حاجة تفتحيها وتعرفي إن فيه حد كان بيفكر فيكي، وبيختار كل تفصيلة وهو مبسوط إنه بيعملها عشانك.</p><p>يمكن دي شاشة صغيرة… بس اللي وراها حب كبير أوي.</p><button onclick="go('s3')">كمّلي يا مزتي</button></div></section>
+<section id="s3"><div class="card"><div class="tag">اختاري سبب من مليون سبب</div><h2>إنتِ حلوة في عيني ليه؟</h2><div class="choices"><button onclick="say(0)">ضحكتك</button><button onclick="say(1)">كلامك</button><button onclick="say(2)">طبيعتك</button><button onclick="say(3)">كل تفاصيلك</button></div><p id="answer">اختاري واحدة ❤️</p><button onclick="go('s4')">الرسالة اللي مستنياكي</button></div></section>
+<section id="s4"><div class="card"><div class="tag">من قلبي لقلبك</div><h2>يا حبيبتي…</h2><div class="letter">كل سنة وإنتِ طيبة يا حبيبة، يا حبيبتي ومزتي وأجمل صدفة وأحلى اختيار في حياتي.
+
+أنا مش عايز يوم ميلادك يبقى مجرد تهنئة وخلاص. عايزه يفكّرك إنك محبوبة، وإن وجودك فارق، وإن فيه قلب بيتمنى يشوفك مبسوطة ومرتاحة، وبيفرح من قلبه لما يشوف ضحكتك.
+
+إنتِ بالنسبالي حبيبتي وصاحبتي وحتة من روحي. بحب هزارك وتفاصيلك وطريقتك، وحتى الحاجات الصغيرة اللي يمكن إنتِ مش واخدة بالك منها.
+
+ولو الدنيا تعبتك في يوم، مش لازم تمثلي إنك قوية طول الوقت. احكيلي لو حابة، واسكتي لو ده اللي يريحك… أنا عايز أكون جنبك بحب واحترام، مش بضغط ولا بكلام وخلاص.
+
+الهدية دي بسيطة قدام اللي جوايا، بس أتمنى كل مرة تشوفيها تفتكري إن فيه حد قعد شهر يحضّرلك لحظة مخصوص، عشان إنتِ تستاهلي يتعملك حاجة بحب.
+
+كل سنة وإنتِ حبيبتي… وكل سنة وإنتِ أقرب لكل اللي نفسك فيه. ❤️</div><button onclick="go('s5');party()">آخر مفاجأة</button></div></section>
+<section id="s5"><div class="card"><div class="heart">💗</div><div class="tag">عيد ميلاد سعيد يا حبيبة</div><h1>بحبك</h1><p>أتمنى سنتك الجديدة تكون أحنّ عليكي، مليانة ضحك وراحة وتحقيق لكل اللي نفسك فيه.</p><p style="color:#f4d79f">من الشخص اللي اختار يعملك الهدية دي بإيده وقلبه.</p><button onclick="party()">اضغطي هنا عشان نفرح 🎉</button></div></section>
+<script>
+function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+function say(n){let a=['ضحكتك بتغيّر شكل اليوم كله، وبتخليني عايز أضحك معاكي من غير سبب. ❤️','حتى الكلام العادي معاكي بيبقى له طعم تاني… صوتك وحكاويكي غاليين عندي.','عشان مش محتاجة تبقي نسخة من أي حد. على طبيعتك كفاية وزيادة.','عشان إنتِ إنتِ… ودي لوحدها أحلى إجابة عندي. 💗'];document.getElementById('answer').textContent=a[n]}
+function party(){for(let i=0;i<55;i++){let e=document.createElement('b');e.textContent=['💗','✨','🌸','💕'][Math.random()*4|0];e.style.cssText=`position:fixed;z-index:5;top:-30px;left:${Math.random()*100}vw;font-size:${18+Math.random()*22}px;animation:drop ${3+Math.random()*3}s linear`;document.body.append(e);setTimeout(()=>e.remove(),6500)}}
+let st=document.createElement('style');st.textContent='@keyframes drop{to{transform:translateY(110vh) rotate(600deg);opacity:0}}';document.head.append(st);
+let c=document.getElementById('stars'),x=c.getContext('2d'),a=[];function size(){c.width=innerWidth;c.height=innerHeight;a=Array.from({length:100},()=>[Math.random()*c.width,Math.random()*c.height,Math.random()*1.5+.3])}function draw(){x.clearRect(0,0,c.width,c.height);a.forEach(s=>{x.fillStyle='rgba(255,230,245,'+(Math.random()*.7+.2)+')';x.fillRect(s[0],s[1],s[2],s[2])});requestAnimationFrame(draw)}onresize=size;size();draw();
+</script></html>
